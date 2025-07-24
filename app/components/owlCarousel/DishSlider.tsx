@@ -16,7 +16,7 @@ const DishSlider: React.FC = () => {
         { name: 'Chicekn Malai Tikka', imgUrl: '/Malai Chicken tikka.png' },
         { name: 'Mutton Seekh Kebab', imgUrl: '/mutton seekh kebab.png' },
         { name: 'Tandoori Chicken', imgUrl: '/3.png' },
-        { name: 'Paneer Tikka', imgUrl: '/stuffedPaneertikka.png' },
+        { name: 'Paneer Tikka', imgUrl: '/paneer.jpg' },
         { name: 'Veg Kebab', imgUrl: '/Veg Kebab.png' },
         { name: 'Chicken Tikka', imgUrl: '/chicken tikka.png' },
     ];
