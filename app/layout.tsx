@@ -1,4 +1,5 @@
 import { Reem_Kufi } from "next/font/google";
+import { Analytics } from '@vercel/analytics/react'
 import "./globals.css";
 
 // Load the Reem Kufi font
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body className={`${reemKufi.variable} antialiased`}>
         {children}
+          <Analytics />
       </body>
     </html>
   );
